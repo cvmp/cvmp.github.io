@@ -203,7 +203,7 @@ year: 2026
     </ul>
   </li>  
   <li>
-    <a href="#dadi-einarsson">Daði Einarsson and Tom Horton</a>
+    <a href="#dadi-einarsson">Daði Einarsson and Thomas Horton</a>
     <ul>
       <li>House of the Dragon Season 3: The Battle of the Gullet</li>
     </ul>
@@ -478,7 +478,7 @@ year: 2026
 
 
 <article class="speaker-entry" id="dadi-einarsson">
-  <h3>Daði Einarsson and Tom Horton</h3>
+  <h3>Daði Einarsson and Thomas Horton</h3>
   <p class="speaker-affiliation">VFX Supervisor and VFX Producer, House of the Dragon</p>
   <p class="talk-title">
     House of the Dragon Season 3: The Battle of the Gullet
@@ -493,7 +493,7 @@ year: 2026
   </em></p>
 
   <p><em>
-    <strong>Biography (Tom Horton):</strong> Thomas Horton is an award-winning VFX Producer with over 25 years of global experience. Trusted by visionary filmmakers including Ron Howard, David Goyer, Tom Hooper, and Barry Sonnenfeld, he has led visual effects for major projects at NBCUniversal, Starz, Netflix, and HBO. His credits include House of the Dragon, Thirteen Lives, A Series of Unfortunate Events, and The King's Speech. A two-time RTS and VES Award winner, he recently earned multiple Emmy, BAFTA, and VES nominations for House of the Dragon, and is currently producing VFX for its fourth season.
+    <strong>Biography (Thomas Horton):</strong> Thomas Horton is an award-winning VFX Producer with over 25 years of global experience. Trusted by visionary filmmakers including Ron Howard, David Goyer, Tom Hooper, and Barry Sonnenfeld, he has led visual effects for major projects at NBCUniversal, Starz, Netflix, and HBO. His credits include House of the Dragon, Thirteen Lives, A Series of Unfortunate Events, and The King's Speech. A two-time RTS and VES Award winner, he recently earned multiple Emmy, BAFTA, and VES nominations for House of the Dragon, and is currently producing VFX for its fourth season.
   </em></p>
 </article>
 

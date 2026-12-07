@@ -63,7 +63,6 @@ year: 2026
 						<li>Towards Accessible Video Production: An Auditable Constraint-Based Pipeline for Automatic Audio Description<br/><i>Yuhan Wang, Gavin Kearney, Dar'ya Guarnera (University of York and CoSTAR Live Lab)</i></li>
 						<li>Visualising Multimodal Cognitive State During Competitive Gameplay<br/><i>Bradley Young (Winthrop University)</i></li>
 						<li>Predicting Game Engine Interface Changes from User Intent<br/><i>Oberon Buckingham-West, Polly Dalton, Simon Hadfield, Andrew Gilbert (University of Surrey and Royal Holloway University of London)</i></li>
-						<li>Virtual Splat Designer: Generative Film Set Design in VR Gaussian Splatting<br/><i>Pauline Leininger, Christoph J. Weber (University of Television and Film Munich, Technical University of Munich and LMU Munich)</i></li>
 						<li>TemporalMamba-8K: An Efficient Structured State Space Model for 4K-to-8K Video Super-Resolution<br/><i>Simin Mirzaei, Michael Jaeger, Panos Nasiopoulos, Rabab Ward (The University of British Columbia)</i></li>
 						<li><b>Demos:</b></li>
 						<li>Demonstrating Automated Audio Description and Scene Understanding using SAIReco's Video Analysis Suite<br/><i>Mahrukh Awan, Asmar Nadeem, Armin Mustafa (SAIReco Ltd. and University of Surrey)</i></li>
@@ -153,6 +152,7 @@ year: 2026
 						<li>Scripty: An Agentic Tool for Continuity Error Detection in Film<br/><i>Zichun Liu, Nicholas Morrison, Mairead Grogan, Ben Kent (University College London and Foundry)</i></li>
 						<li>Anatomically aware text-to-3D avatar generation<br/><i>Zhefei Meng, Stamos Katsigiannis, Ioannis Ivrissimtzis (Durham University)</i></li>
 						<li>OpenVolumetric: An Open-Source Format and Framework for Cross-Platform Volumetric Video<br/><i>Marco Volino (University of Surrey)</i></li>
+						<li>Virtual Splat Designer: Generative Film Set Design in VR Gaussian Splatting<br/><i>Pauline Leininger, Christoph J. Weber (University of Television and Film Munich, Technical University of Munich and LMU Munich)</i></li>
 						<li><b>Demos:</b></li>
 						<li>Hidden in the Spectrum: Bringing Spectral Colour to RGB Renderers<br/><i>Jiaqi Yu, Dar'ya Guarnera, Giuseppe Claudio Guarnera (University of York and Lumirithmic Ltd)</i></li>
 					</ul>

@@ -63,7 +63,7 @@ We would like to thank the following sponsors without whom this event, in partic
   </div>
 </div>
 
-<h2>Academic Partners</h2>
+<h2>Academic Sponsors</h2>
 
 <div class="sponsor-tier academic-tier">
   <div class="sponsor-grid">

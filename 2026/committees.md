@@ -49,7 +49,7 @@ year: 2026
         <h4 class="panel-title">Industry Chair</h4>
       </div>
       <div class="panel-body">
-        <h4><a href="http://www.megalithic-visions.org/oliver/" target="_blank">Oliver Grau</a><br><small>Intel, Germany</small></h4>
+        <h4><a href="http://www.megalithic-visions.org/oliver/" target="_blank">Oliver Grau</a><br><small>Consultant, Liminal-labs, Germany</small></h4>
         <h4><a href="https://www.coppola-nicholson.com/" target="_blank">Sara Coppola-Nicholson</a><br><small>Cooke Optics, UK</small></h4>
       </div>
     </div>
@@ -163,7 +163,7 @@ year: 2026
         <div class="row">
           <div class="col-xs-12 col-sm-4 col-lg-4">
             <h4><a href="https://marcovolino.github.io/" target="_blank">Marco Volino</a><br><small>University of Surrey, UK</small></h4>
-            <h4><a href="http://www.megalithic-visions.org/oliver/" target="_blank">Oliver Grau</a><br><small>Intel, Germany</small></h4>
+            <h4><a href="http://www.megalithic-visions.org/oliver/" target="_blank">Oliver Grau</a><br><small>Consultant, Liminal-labs, Germany</small></h4>
           </div>
           <div class="col-xs-12 col-sm-4 col-lg-4">
             <h4><a href="https://researchportal.bath.ac.uk/en/persons/neill-campbell" target="_blank">Neill Campbell</a><br><small>University of Bath, UK</small></h4>
@@ -195,14 +195,14 @@ year: 2026
             <h4>Florian Barthel<br><small>Fraunhofer HHI / Humboldt University Berlin</small></h4>
             <h4>Robert Dawes<br><small>BBC Research &amp; Development</small></h4>
             <h4>Daljit Singh Dhillon<br><small>Clemson University</small></h4>
-            <h4>Farshad Einabadi<br><small>University of Surrey</small></h4>
+            <h4>Farshad Einabadi<br><small>Foundry</small></h4>
             <h4>Peter Eisert<br><small>Fraunhofer HHI / Humboldt University Berlin</small></h4>
             <h4>Umar Farooq<br><small>University of Surrey</small></h4>
             <h4>Lena Gieseke<br><small>Filmuniversität Babelsberg KONRAD WOLF</small></h4>
             <h4>Andrew Gilbert<br><small>University of Surrey</small></h4>
           </div>
           <div class="col-xs-12 col-sm-4 col-lg-4">
-            <h4>Oliver Grau<br><small>Intel</small></h4>
+            <h4>Oliver Grau<br><small>Consultant, Liminal-labs</small></h4>
             <h4>Dar'ya Guarnera<br><small>University of York</small></h4>
             <h4>Peter Hall<br><small>University of Bath</small></h4>
             <h4>Anna Hilsmann<br><small>Fraunhofer HHI</small></h4>
@@ -215,7 +215,7 @@ year: 2026
             <h4>Changjae Oh<br><small>Queen Mary University of London</small></h4>
             <h4>Christian Richardt<br><small>Meta Reality Labs</small></h4>
             <h4>Moira Shooter<br><small>Industrial Light &amp; Magic</small></h4>
-            <h4>Graham Thomas<br><small>BBC</small></h4>
+            <h4>Graham Thomas<br><small>University of Surrey</small></h4>
             <h4>Peter Vangorp<br><small>Utrecht University</small></h4>
             <h4>Zhidong Xiao<br><small>Bournemouth University</small></h4>
           </div>
